@@ -6,7 +6,7 @@
 /*   By: mariaalm <mariaalm@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/08 09:21:05 by mariaalm          #+#    #+#             */
-/*   Updated: 2025/09/09 13:22:35 by mariaalm         ###   ########.fr       */
+/*   Updated: 2025/09/15 09:19:45 by mariaalm         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,9 @@
 
 char	*ft_strdup(char *src)
 {
-	int	i;
-	int	size;
-	int	*dest;
+	int		i;
+	int		size;
+	char	*dest;
 
 	i = 0;
 	size = 0;
@@ -27,7 +27,7 @@ char	*ft_strdup(char *src)
 	dest = malloc(size + 1);
 	if (dest == NULL)
 		return (NULL);
-	while(src[i] != '\0')
+	while (src[i] != '\0')
 	{
 		dest[i] = src[i];
 		i++;
@@ -35,6 +35,7 @@ char	*ft_strdup(char *src)
 	dest[i] = '\0';
 	return (dest);
 }
+/*
 int main(void)
 {
 	char src[] = "hello, testing";
@@ -43,3 +44,4 @@ int main(void)
 	new_src = ft_strdup(src);
 	printf("%s\n", new_src);
 }
+*/
